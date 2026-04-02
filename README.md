@@ -1,3 +1,9 @@
+## About
+
+Hi, I'm Mohit Kumar. I work at the intersection of AI research and engineering, building retrieval systems, fine-tuning models, and shipping production LLM infrastructure. I have deep interest in software, systems & ML. I love general ML research, building full-stack applications, and scaling infrastructure.
+
+---
+
 ## Working History
 
 - **Data Scientist**, [Blackcoffer](https://www.blackcoffer.com/) (August 2025 – Present) 
