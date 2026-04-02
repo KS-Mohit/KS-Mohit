@@ -1,7 +1,7 @@
 ## Working History
 
 - **Data Scientist**, [Blackcoffer](https://www.blackcoffer.com/) (August 2025 – Present) 
-- **Machine Learning Intern**, [Labmentix](https://www.labmentix.in/) (May 2025 – July 2025) 
+- **Machine Learning Intern**, [Labmentix](https://www.labmentix.in/) (Feb 2025 – July 2025) 
 
 ---
 
