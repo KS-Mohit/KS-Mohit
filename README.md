@@ -6,8 +6,8 @@ Hi, I'm Mohit Kumar. I work at the intersection of AI research and engineering, 
 
 ## Working History
 
-- **Data Scientist**, [Blackcoffer](https://www.blackcoffer.com/) (August 2025 – Present) 
-- **Machine Learning Intern**, [Labmentix](https://www.labmentix.in/) (Feb 2025 – July 2025) 
+- **Data Scientist**, [Blackcoffer](https://www.blackcoffer.com/) (Present) 
+- **Machine Learning Intern**, [Labmentix](https://www.labmentix.in/) 
 
 ---
 
